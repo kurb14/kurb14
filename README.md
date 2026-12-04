@@ -50,9 +50,4 @@
 </div>
 
 <h3 align="left"><b>GitHub stats</b></h3>
-<div id="stats">
-  <img src="https://github-readme-stats.vercel.app/api?username=kurb14&show_icons=true&hide_border=true&theme=tokyonight" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kurb14&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Top languages"/>
-</div>
-
 <img src="https://streak-stats.demolab.com?user=kurb14&hide_border=true&theme=tokyonight" alt="GitHub streak"/>
